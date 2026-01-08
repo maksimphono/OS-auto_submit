@@ -1,0 +1,7 @@
+
+1. Pull all the labs from main branch of their repositories
+
+2. For each lab:
+	Use "GET /repos/{owner}/{repo}/compare/{base}...{head}", if startus is 'ahead' - perform `make submit`
+	Wait 15-20 minutes, perform `make score` and record the result into file "results.json", which is a json file with responses to `make score` for each lab
+	Add result files to commit and make a pull request to the repository using
